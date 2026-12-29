@@ -26,3 +26,4 @@ http://127.0.0.1:5173/
 - Product photos are Instagram placeholders in `public/products/`.
 
 <img width="525" height="875" alt="image" src="https://github.com/user-attachments/assets/678a709d-9dcb-46e8-bc8b-2c1e1de5bece" />
+<img width="1247" height="832" alt="Фасад" src="https://github.com/user-attachments/assets/be186b22-ab28-47e5-9cd9-44b83228417f" />
