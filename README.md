@@ -24,3 +24,5 @@ http://127.0.0.1:5173/
   Or: `curl -sS "https://api.telegram.org/bot<TOKEN>/setWebhook" -d "url=https://jackets-inoxiris.vercel.app/api/telegram/webhook" -d 'allowed_updates=["callback_query"]'`. Token never ships to the browser; keep it only in Vercel env / local shell.
 - Copy / i18n: `src/i18n/messages.ts` (RU live; EN scaffold hidden).
 - Product photos are Instagram placeholders in `public/products/`.
+
+<img width="525" height="875" alt="image" src="https://github.com/user-attachments/assets/678a709d-9dcb-46e8-bc8b-2c1e1de5bece" />
